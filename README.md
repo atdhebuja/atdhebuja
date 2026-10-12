@@ -36,11 +36,19 @@ The case study includes a research-to-consulting process model, research registe
 
 [Explore the case study →](https://github.com/atdhebuja/CIO-case-study) · [Read the article →](https://www.atdheb.com/ict-academy-cio-case-study/)
 
+
+### [SOC Lab and Cybersecurity Workforce Development](https://github.com/atdhebuja/CU-Bloomsburg-SOC-Lab)
+
+**SOC Lab Developer and Independent-Study Instructor | Commonwealth University–Bloomsburg | Fall 2025–present**
+
+I developed an educational SOC Lab and a 15-week independent-study curriculum integrating TheHive, Cortex, MISP, Wazuh, Velociraptor, Suricata, and Caldera. Students practice incident investigation, threat intelligence correlation, endpoint forensics, and detection analysis.
+
+The portfolio includes infrastructure diagrams, selected hands-on exercises, and the SOC Talent Bridge Initiative connecting student learning with practitioner engagement and workforce opportunities.
+
+[Explore the project →](https://github.com/atdhebuja/CU-Bloomsburg-SOC-Lab) · [University feature article →](https://www.commonwealthu.edu/news/building-cybersecurity-workforce-soc-lab-experience-cu-bloomsburg)
+
 ### IIoT and WSN Security Research
 Projects related to IIoT infrastructure, wireless sensor network simulation, cyber threat datasets, and anomaly detection models.
-
-### SOC and Incident Response Labs
-Hands-on environments for teaching and simulating real-world SOC workflows, including alert triage, case management, threat intelligence, and forensic evidence handling.
 
 ### Digital Forensics and IoT Evidence Generation
 Research and teaching projects focused on IoT forensic evidence, sensor-based event logging, USB/device activity, and distributed evidence collection.
