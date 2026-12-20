@@ -21,11 +21,12 @@ I build AI-assisted cybersecurity tools, hands-on labs, and research testbeds fo
 
 ### [Establishing and Leading Academia CERT](https://github.com/atdhebuja/Academic-cert-case-study)
 
-###**Founder and CERT Manager | 2016–2018**
+**Founder and CERT Manager | 2016–2018**
 
 I founded and led an academic Computer Emergency Response Team, developing its cybersecurity strategy, governance policies, laboratory, and student internship program. I led preparation and coordination supporting FIRST membership and Trusted Introducer accreditation.
 
 [Explore the case study →](https://github.com/atdhebuja/Academic-cert-case-study)
+
 ---
 ### [CIO Leadership at ICT Academy](https://github.com/atdhebuja/CIO-case-study)
 
