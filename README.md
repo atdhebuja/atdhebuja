@@ -36,6 +36,11 @@ The case study includes a research-to-consulting process model, research registe
 
 [Explore the case study →](https://github.com/atdhebuja/CIO-case-study) · [Read the article →](https://www.atdheb.com/ict-academy-cio-case-study/)
 
+### AI-Assisted Cybersecurity Lab
+
+I designed and built a lab that connects an AI assistant to cybersecurity tools through a human approval step. Learners can ask a question in plain English, inspect the tool’s output, and decide whether the evidence supports the AI’s interpretation. The project demonstrates AI integration, human oversight, and hands-on cybersecurity education.
+
+[Explore the project](https://github.com/atdhebuja/claude-kali-mcp-lab/) · [Watch the demo](https://youtu.be/RqQwc46PVcU)
 
 ### [SOC Lab and Cybersecurity Workforce Development](https://github.com/atdhebuja/CU-Bloomsburg-SOC-Lab)
 
