@@ -2,7 +2,7 @@
 
 **Cybersecurity Professor | CISO | Researcher | AI Engineering for Cybersecurity | Author | Speaker**
 
-I work at the intersection of **cybersecurity, artificial intelligence, digital forensics, IIoT/IoT security, SOC operations, and applied cyber education**. My work focuses on building practical cybersecurity laboratories, research datasets, cyber-physical testbeds, and machine learning–supported security models for education, research, and industry collaboration.
+I build AI-assisted cybersecurity tools, hands-on labs, and research testbeds for security operations, digital forensics, and IoT/IIoT security. My work includes connecting AI agents to security tools, designing workflows with human approval, and applying machine learning to threat and anomaly detection. Additionally on building practical cybersecurity laboratories, research datasets, cyber-physical testbeds for education, research, and industry collaboration.
 
 ## Research and Technical Focus
 
