@@ -59,21 +59,21 @@ The portfolio includes infrastructure diagrams, selected hands-on exercises, and
 ---
 ### IIoT and WSN Security Research
 Projects related to IIoT infrastructure, wireless sensor network simulation, cyber threat datasets, and anomaly detection models.
----
 
+---
 ### Digital Forensics and IoT Evidence Generation
 Research and teaching projects focused on IoT forensic evidence, sensor-based event logging, USB/device activity, and distributed evidence collection.
----
 
+---
 ### Python Cybersecurity Tools
 Python-based tools for reconnaissance, scanning, vulnerability assessment, exploitation practice, and security reporting.
----
 
+---
 ## Teaching and Applied Cybersecurity
 
 I design and teach applied cybersecurity, digital forensics, and IoT security courses using practical labs, simulated environments, and research-backed exercises. My teaching approach combines academic foundations with industry-style workflows and hands-on technical implementation.
----
 
+---
 ## Collaboration Interests
 
 I am open to collaboration in:
