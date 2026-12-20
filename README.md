@@ -10,6 +10,7 @@ I build AI-assisted cybersecurity tools, hands-on labs, and research testbeds fo
 - Business process modeling (BPMN) and research-to-consulting workflows
 - Industrial Internet of Things (IIoT) and IoT cybersecurity
 - Artificial Intelligence agentic engineering setup design
+- - **AI engineering for cybersecurity** — AI agents, security tool integration, human approval, and verification of tool results
 - Digital forensics and incident response
 - SOC lab design, threat intelligence, and case management
 - Wireless Sensor Networks (WSN) and cyber-physical security
